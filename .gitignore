@@ -1,0 +1,11 @@
+dist/
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.tmp
+*.pdb
+*.exe
+*.ico
+*.zip
